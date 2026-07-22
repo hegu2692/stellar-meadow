@@ -31,7 +31,7 @@ Here you can find the open-source resources and multi-omics databases developed 
 ### 2. CardioRisk-DB: Cardiotoxicity Screening Platform
 
 **Primary Server:** [http://103.212.49.73:30168/CardioRisk-DB/](http://103.212.49.73:30168/CardioRisk-DB/)  
-**Backup Server:** [https://zhang-lab-database.shinyapps.io/CardioRisk-DB/](https://zhang-lab-database.shinyapps.io/CardioRisk-DB/)
+
 
 <br>
 
