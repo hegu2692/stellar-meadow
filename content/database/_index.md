@@ -11,7 +11,6 @@ Here you can find the open-source resources and multi-omics databases developed 
 ### 1. KICDB: Kinase Inhibitor Cardiotoxicity Database
 
 **Primary Server:** [http://103.212.49.73:30168/KICDB/](http://103.212.49.73:30168/KICDB/)
-**Backup Server:** [https://zhang-lab-database.shinyapps.io/KICDB/](https://zhang-lab-database.shinyapps.io/KICDB/)  
 **Official Publication:** *Br J Pharmacol* (2026) | [DOI: 10.1111/bph.70599](https://bpspubs.onlinelibrary.wiley.com/doi/10.1111/bph.70599) | [PMID: 42464730](https://pubmed.ncbi.nlm.nih.gov/42464730/)
 
 <br>
